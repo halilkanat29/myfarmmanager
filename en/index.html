@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Farm Manager – Farm ledger for cattle, sheep and goats</title><meta name="description" content="From ear tag to birth, weighing to Qurbani records: your farm’s ledger. Works without internet. Android and Windows.">
+<meta property="og:title" content="My Farm Manager – Farm ledger for cattle, sheep and goats"><meta property="og:description" content="From ear tag to birth, weighing to Qurbani records: your farm’s ledger. Works without internet. Android and Windows."><meta property="og:image" content="../img/og-en.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="../favicon.png"><link rel="alternate" hreflang="tr" href="../">
+<style>:root{--g:#0d4930;--g2:#0a3a26;--gold:#b8923a;--gold2:#d8b665;--paper:#eef1ea;--ink:#14231b;--mut:#516157;--line:#cfd6c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+a{color:inherit}a:focus-visible,.strip:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:28px;padding:10px clamp(16px,4vw,48px);background:var(--g2);color:#f3f1e6}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;text-decoration:none;margin-right:auto}.brand img{border-radius:9px}
+.top nav{display:flex;gap:22px}.top nav a,.lang{text-decoration:none;font-size:15px;opacity:.85}.top nav a:hover,.lang:hover{opacity:1;color:var(--gold2)}
+.lang{border:1px solid #ffffff44;border-radius:99px;padding:4px 14px}
+.hero{background:var(--g);color:#f3f1e6;overflow:hidden}
+.hero-in{max-width:1180px;margin:auto;padding:clamp(48px,9vw,110px) clamp(16px,4vw,48px);display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.015em}
+.lead{font-size:clamp(18px,2vw,22px);max-width:34ch;margin:22px 0 32px;color:#dfe6d8}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.btn{display:inline-block;background:var(--gold2);color:#1b1708;font-weight:650;text-decoration:none;padding:13px 24px;border-radius:12px}
+.btn:hover{background:#e6c878}.btn.ghost{background:transparent;color:#f3f1e6;border:1.5px solid #ffffff55}.btn.ghost:hover{background:#ffffff14}
+.small{font-size:14px;color:var(--mut);margin:14px 0 0}.hero .small{color:#b9c8bb}
+.hero-ph{position:relative;height:560px}
+.emb{position:absolute;left:62%;top:50%;margin:-310px 0 0 -310px;width:620px;max-width:none;opacity:.5;-webkit-mask:radial-gradient(circle,#000 45%,transparent 72%);mask:radial-gradient(circle,#000 45%,transparent 72%)}
+.phone{position:absolute;width:250px;padding:9px;background:#0b1510;border-radius:34px;box-shadow:0 30px 60px #00000055}
+.phone img{display:block;width:100%;height:auto;border-radius:26px}
+.p1{left:34%;top:30px;transform:rotate(3deg);z-index:2}.p2{left:6%;top:90px;transform:rotate(-6deg);width:220px}
+.sec{max-width:1080px;margin:auto;padding:clamp(44px,6vw,72px) clamp(16px,4vw,48px)}.sec>h2{font-size:clamp(28px,4vw,44px);max-width:20ch;margin-bottom:36px}
+.sec>p{max-width:60ch;color:var(--mut)}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin:0}
+.f{padding:20px 0;border-top:1px solid var(--line)}.f dt{font-weight:650;font-size:18px;color:var(--g)}.f dd{margin:6px 0 0;color:var(--mut);max-width:46ch}
+.off{background:var(--g2);color:#f3f1e6}.off div{max-width:1080px;margin:auto;padding:clamp(48px,7vw,88px) clamp(16px,4vw,48px)}
+.off h2{font-size:clamp(28px,4vw,44px);margin-bottom:16px}.off p{max-width:56ch;color:#d3dcd0;margin:0;font-size:19px}
+.wide{max-width:none;padding-right:0;padding-bottom:24px}.wide>h2{margin-left:max(0px,calc((100vw - 1080px)/2))}
+.strip{display:flex;gap:24px;overflow-x:auto;padding:8px max(16px,calc((100vw - 1080px)/2 + 48px)) 28px;scroll-snap-type:x proximity}
+.strip figure{margin:0;flex:none;width:216px;scroll-snap-align:start}.strip img{display:block;width:216px;height:auto;border-radius:22px;border:6px solid #0b1510;background:#0b1510}
+figcaption{margin-top:10px;font-size:15px;color:var(--mut)}
+.rep{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}.rep h2{margin-bottom:14px}.rep ul{margin:0;padding:0;list-style:none;columns:2;column-gap:36px}
+.rep li{padding:9px 0;border-top:1px solid var(--line);break-inside:avoid}
+table{border-collapse:collapse;width:100%;max-width:640px;margin:28px 0 8px}th,td{text-align:left;padding:13px 16px 13px 0;border-bottom:1px solid var(--line)}
+thead th{font-size:14px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--gold)}tbody th{font-weight:650;color:var(--g)}
+.pfs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}.pfs h3{font-size:24px;margin-bottom:8px;color:var(--g)}.pfs p{margin:0;color:var(--mut)}
+.end{background:var(--gold2);text-align:center;padding:clamp(48px,7vw,84px) 16px}.end h2{font-size:clamp(28px,4vw,46px);margin-bottom:24px;color:#1b1708}
+.end .btn{background:var(--g);color:#f3f1e6}.end .btn:hover{background:var(--g2)}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px clamp(16px,4vw,48px);background:var(--g2);color:#b9c8bb;font-size:14px}
+@media(max-width:860px){.hero-in,.rep{grid-template-columns:1fr}.hero-ph{height:470px;order:2}.feats,.pfs{grid-template-columns:1fr}.top nav{display:none}.rep ul{columns:1}.emb{width:460px;margin:-230px 0 0 -230px;left:70%}.phone{width:190px}.p1{left:36%}.p2{left:0;width:170px}.hero-ph{height:420px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><a class="brand" href="./"><img src="../img/icon-180.png" width="36" height="36" alt="">My Farm Manager</a><nav><a href="#features">Features</a><a href="#screens">Screens</a><a href="#reports">Reports</a><a href="#plans">Plans</a></nav><a class="lang" href="../" hreflang="tr">Türkçe</a></header>
+<main>
+<section class="hero"><div class="hero-in"><div class="hero-txt"><h1>Your herd in your pocket, even offline.</h1><p class="lead">From ear tag to birth, weighing to Qurbani records: your farm’s ledger. For cattle, sheep and goats.</p>
+<p class="cta-row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.surudefterim.app">Get it on Google Play</a><a class="btn ghost" href="#features">See the features</a></p><p class="small">Runs on Android, Windows and in the browser.</p></div>
+<div class="hero-ph"><img class="emb" src="../img/emblem.png" width="512" height="512" alt=""><div class="phone p2"><img src="../img/en-03-soy-agaci.jpg" width="216" height="384" alt=""></div><div class="phone p1"><img src="../img/en-01-ana-sayfa.jpg" width="216" height="384" alt="Home"></div></div></div></section>
+<section id="features" class="sec"><h2>Every record from barn, pen and pasture in one place</h2><dl class="feats"><div class="f"><dt>Animal records</dt><dd>Search by government tag and an optional farm tag. Scan a barcode or QR code and see the pedigree.</dd></div><div class="f"><dt>Births and breeding</dt><dd>Log mating, insemination, pregnancy checks and births. Twins and multiples are covered; young are added with their parents.</dd></div><div class="f"><dt>Health and vaccine calendar</dt><dd>Record vaccines, treatments and exams for many animals in one form. Get warnings for meat and milk withdrawal periods.</dd></div><div class="f"><dt>Milk, weight and feed</dt><dd>Enter milk by animal or herd, follow live weight gain and track feed stock.</dd></div><div class="f"><dt>Income and expenses</dt><dd>Enter sales, purchases and costs. See the month’s net profit or loss on the home screen.</dd></div><div class="f"><dt>Qurbani and vow tracking</dt><dd>Keep Qurbani, vow, aqiqah and thanksgiving records with shares, payments, slaughter and delivery status. Only the owner sees them.</dd></div><div class="f"><dt>Staff and vet</dt><dd>Give staff access that matches their job. Financial records stay with the owner.</dd></div><div class="f"><dt>AI assistant</dt><dd>Ask questions about your herd. Answers come from your own records.</dd></div></dl></section>
+<section class="off"><div><h2>Works where the signal doesn’t reach</h2><p>Records are stored on your phone first. When you are online you can sync phone, tablet and computer through your own sync server. The app is available in 25 languages.</p></div></section>
+<section id="screens" class="sec wide"><h2>Screens from the app</h2><div class="strip" tabindex="0"><figure><img src="../img/en-01-ana-sayfa.jpg" width="216" height="384" loading="lazy" alt="Home"><figcaption>Home</figcaption></figure><figure><img src="../img/en-02-hayvanlar.jpg" width="216" height="384" loading="lazy" alt="Animals"><figcaption>Animals</figcaption></figure><figure><img src="../img/en-03-soy-agaci.jpg" width="216" height="384" loading="lazy" alt="Pedigree"><figcaption>Pedigree</figcaption></figure><figure><img src="../img/en-04-takvim.jpg" width="216" height="384" loading="lazy" alt="Calendar"><figcaption>Calendar</figcaption></figure><figure><img src="../img/en-05-padoklar.jpg" width="216" height="384" loading="lazy" alt="Paddocks"><figcaption>Paddocks</figcaption></figure><figure><img src="../img/en-06-finans.jpg" width="216" height="384" loading="lazy" alt="Finance"><figcaption>Finance</figcaption></figure><figure><img src="../img/en-07-asistan.jpg" width="216" height="384" loading="lazy" alt="Assistant"><figcaption>Assistant</figcaption></figure><figure><img src="../img/en-08-hizli-kayit.jpg" width="216" height="384" loading="lazy" alt="Quick entry"><figcaption>Quick entry</figcaption></figure></div></section>
+<section id="reports" class="sec rep"><div><h2>18 reports, all from your own entries</h2><p>They are calculated from the records you enter, then printed or exported.</p></div><ul><li>Herd inventory</li><li>Animal list</li><li>Pedigree certificate</li><li>Animal card</li><li>Breeding summary</li><li>Sex distribution and newborn sex ratio</li><li>Age at first birth</li><li>Total, male and female young</li><li>Calving interval</li><li>Fertility rates</li><li>Insemination success rate</li><li>Twin and multiple births</li><li>Health</li><li>Live weight gain</li><li>Milk yield</li><li>Income and expenses</li><li>Feed use</li><li>Qurbani and vows</li></ul></section>
+<section id="plans" class="sec"><h2>Start free with a small herd</h2><p>The Starter plan is free. Prices appear in Google Play and may change.</p>
+<table><thead><tr><th>Plan</th><th>Animals</th><th>Users</th><th>Per year</th></tr></thead><tbody><tr><th scope="row">Starter</th><td>100</td><td>2</td><td>Free</td></tr><tr><th scope="row">Small</th><td>200</td><td>4</td><td>TRY 500</td></tr><tr><th scope="row">Large</th><td>500</td><td>10</td><td>TRY 1,000</td></tr><tr><th scope="row">Unlimited</th><td>Unlimited</td><td>Unlimited</td><td>TRY 2,000</td></tr></tbody></table><p class="small">Reports, import, sync and the AI assistant unlock with paid plans.</p></section>
+<section class="sec pf"><h2>On your phone, computer and in the browser</h2><div class="pfs"><div><h3>Android</h3><p>Install from Google Play. Scans ear tag barcodes with the camera and sends reminders.</p></div><div><h3>Windows</h3><p>Install with the setup file; it opens locally in your browser.</p></div><div><h3>Browser</h3><p>Open it from any device through your sync server. Sign in with a QR code.</p></div></div></section>
+<section class="end"><h2>Record your first animal today</h2><a class="btn" href="https://play.google.com/store/apps/details?id=com.surudefterim.app">Get it on Google Play</a></section>
+</main>
+<footer><span>© 2026 My Farm Manager</span><a href="../gizlilik.html">Privacy policy</a></footer>
+</body></html>

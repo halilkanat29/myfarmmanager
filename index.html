@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Farm Manager – Sığır, koyun ve keçi için çiftlik defteri</title><meta name="description" content="Küpe numarasından doğuma, tartımdan kurban kaydına kadar işletmenizin defteri. İnternet olmadan da çalışır. Android ve Windows.">
+<meta property="og:title" content="My Farm Manager – Sığır, koyun ve keçi için çiftlik defteri"><meta property="og:description" content="Küpe numarasından doğuma, tartımdan kurban kaydına kadar işletmenizin defteri. İnternet olmadan da çalışır. Android ve Windows."><meta property="og:image" content="img/og-tr.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="favicon.png"><link rel="alternate" hreflang="en" href="en/">
+<style>:root{--g:#0d4930;--g2:#0a3a26;--gold:#b8923a;--gold2:#d8b665;--paper:#eef1ea;--ink:#14231b;--mut:#516157;--line:#cfd6c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+a{color:inherit}a:focus-visible,.strip:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:28px;padding:10px clamp(16px,4vw,48px);background:var(--g2);color:#f3f1e6}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;text-decoration:none;margin-right:auto}.brand img{border-radius:9px}
+.top nav{display:flex;gap:22px}.top nav a,.lang{text-decoration:none;font-size:15px;opacity:.85}.top nav a:hover,.lang:hover{opacity:1;color:var(--gold2)}
+.lang{border:1px solid #ffffff44;border-radius:99px;padding:4px 14px}
+.hero{background:var(--g);color:#f3f1e6;overflow:hidden}
+.hero-in{max-width:1180px;margin:auto;padding:clamp(48px,9vw,110px) clamp(16px,4vw,48px);display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.015em}
+.lead{font-size:clamp(18px,2vw,22px);max-width:34ch;margin:22px 0 32px;color:#dfe6d8}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.btn{display:inline-block;background:var(--gold2);color:#1b1708;font-weight:650;text-decoration:none;padding:13px 24px;border-radius:12px}
+.btn:hover{background:#e6c878}.btn.ghost{background:transparent;color:#f3f1e6;border:1.5px solid #ffffff55}.btn.ghost:hover{background:#ffffff14}
+.small{font-size:14px;color:var(--mut);margin:14px 0 0}.hero .small{color:#b9c8bb}
+.hero-ph{position:relative;height:560px}
+.emb{position:absolute;left:62%;top:50%;margin:-310px 0 0 -310px;width:620px;max-width:none;opacity:.5;-webkit-mask:radial-gradient(circle,#000 45%,transparent 72%);mask:radial-gradient(circle,#000 45%,transparent 72%)}
+.phone{position:absolute;width:250px;padding:9px;background:#0b1510;border-radius:34px;box-shadow:0 30px 60px #00000055}
+.phone img{display:block;width:100%;height:auto;border-radius:26px}
+.p1{left:34%;top:30px;transform:rotate(3deg);z-index:2}.p2{left:6%;top:90px;transform:rotate(-6deg);width:220px}
+.sec{max-width:1080px;margin:auto;padding:clamp(44px,6vw,72px) clamp(16px,4vw,48px)}.sec>h2{font-size:clamp(28px,4vw,44px);max-width:20ch;margin-bottom:36px}
+.sec>p{max-width:60ch;color:var(--mut)}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin:0}
+.f{padding:20px 0;border-top:1px solid var(--line)}.f dt{font-weight:650;font-size:18px;color:var(--g)}.f dd{margin:6px 0 0;color:var(--mut);max-width:46ch}
+.off{background:var(--g2);color:#f3f1e6}.off div{max-width:1080px;margin:auto;padding:clamp(48px,7vw,88px) clamp(16px,4vw,48px)}
+.off h2{font-size:clamp(28px,4vw,44px);margin-bottom:16px}.off p{max-width:56ch;color:#d3dcd0;margin:0;font-size:19px}
+.wide{max-width:none;padding-right:0;padding-bottom:24px}.wide>h2{margin-left:max(0px,calc((100vw - 1080px)/2))}
+.strip{display:flex;gap:24px;overflow-x:auto;padding:8px max(16px,calc((100vw - 1080px)/2 + 48px)) 28px;scroll-snap-type:x proximity}
+.strip figure{margin:0;flex:none;width:216px;scroll-snap-align:start}.strip img{display:block;width:216px;height:auto;border-radius:22px;border:6px solid #0b1510;background:#0b1510}
+figcaption{margin-top:10px;font-size:15px;color:var(--mut)}
+.rep{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}.rep h2{margin-bottom:14px}.rep ul{margin:0;padding:0;list-style:none;columns:2;column-gap:36px}
+.rep li{padding:9px 0;border-top:1px solid var(--line);break-inside:avoid}
+table{border-collapse:collapse;width:100%;max-width:640px;margin:28px 0 8px}th,td{text-align:left;padding:13px 16px 13px 0;border-bottom:1px solid var(--line)}
+thead th{font-size:14px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--gold)}tbody th{font-weight:650;color:var(--g)}
+.pfs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}.pfs h3{font-size:24px;margin-bottom:8px;color:var(--g)}.pfs p{margin:0;color:var(--mut)}
+.end{background:var(--gold2);text-align:center;padding:clamp(48px,7vw,84px) 16px}.end h2{font-size:clamp(28px,4vw,46px);margin-bottom:24px;color:#1b1708}
+.end .btn{background:var(--g);color:#f3f1e6}.end .btn:hover{background:var(--g2)}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px clamp(16px,4vw,48px);background:var(--g2);color:#b9c8bb;font-size:14px}
+@media(max-width:860px){.hero-in,.rep{grid-template-columns:1fr}.hero-ph{height:470px;order:2}.feats,.pfs{grid-template-columns:1fr}.top nav{display:none}.rep ul{columns:1}.emb{width:460px;margin:-230px 0 0 -230px;left:70%}.phone{width:190px}.p1{left:36%}.p2{left:0;width:170px}.hero-ph{height:420px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><a class="brand" href="./"><img src="img/icon-180.png" width="36" height="36" alt="">My Farm Manager</a><nav><a href="#ozellikler">Özellikler</a><a href="#ekranlar">Ekranlar</a><a href="#raporlar">Raporlar</a><a href="#paketler">Paketler</a></nav><a class="lang" href="en/" hreflang="en">English</a></header>
+<main>
+<section class="hero"><div class="hero-in"><div class="hero-txt"><h1>Sürünüz cebinizde, internet olmasa da.</h1><p class="lead">Küpe numarasından doğuma, tartımdan kurban kaydına kadar işletmenizin defteri. Sığır, koyun ve keçi için.</p>
+<p class="cta-row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.surudefterim.app">Google Play’den indir</a><a class="btn ghost" href="#ozellikler">Özellikleri gör</a></p><p class="small">Android, Windows ve tarayıcıda çalışır.</p></div>
+<div class="hero-ph"><img class="emb" src="img/emblem.png" width="512" height="512" alt=""><div class="phone p2"><img src="img/tr-03-soy-agaci.jpg" width="216" height="384" alt=""></div><div class="phone p1"><img src="img/tr-01-ana-sayfa.jpg" width="216" height="384" alt="Ana sayfa"></div></div></div></section>
+<section id="ozellikler" class="sec"><h2>Ahırda, ağılda, meradaki her kayıt tek yerde</h2><dl class="feats"><div class="f"><dt>Hayvan kayıtları</dt><dd>Devlet küpe no ve isteğe bağlı işletme küpe no ile arayın. Barkod ya da QR okutun, soy ağacını görün.</dd></div><div class="f"><dt>Doğum ve üreme</dt><dd>Katım, tohumlama, gebelik kontrolü ve doğumu girin. İkiz ve çoklu doğumlar, yavrular ana-baba bağıyla listeye eklenir.</dd></div><div class="f"><dt>Sağlık ve aşı takvimi</dt><dd>Aşı, tedavi ve muayeneyi birden çok hayvana tek formda yazın. Et ve süt bekleme süreleri için uyarı alın.</dd></div><div class="f"><dt>Süt, tartım ve yem</dt><dd>Hayvan ya da sürü bazında süt girin, canlı ağırlık artışını izleyin, yem stokunuzu takip edin.</dd></div><div class="f"><dt>Gelir ve gider</dt><dd>Satış, alış ve masrafları girin. Ana sayfada ayın net kâr ya da zararını görün.</dd></div><div class="f"><dt>Kurban ve adak takibi</dt><dd>Kurban, adak, akika ve şükür kayıtlarını hisse, ödeme, kesim ve teslim durumuyla tutun. Yalnız işletme sahibi görür.</dd></div><div class="f"><dt>Çalışan ve veteriner</dt><dd>Çalışanlara görevi ve yetkisi kadar erişim verin. Mali kayıtlar sahibine özel kalır.</dd></div><div class="f"><dt>Yapay zekâ asistanı</dt><dd>Sürünüzle ilgili sorular sorun. Yanıt, kendi kayıtlarınızdan gelir.</dd></div></dl></section>
+<section class="off"><div><h2>İnternet çekmeyen yerde de çalışır</h2><p>Kayıtlar önce telefonunuzda saklanır. Bağlantı olduğunda isterseniz kendi eşitleme sunucunuzla telefon, tablet ve bilgisayar arasında eşitlenir. Uygulama 25 dilde kullanılır.</p></div></section>
+<section id="ekranlar" class="sec wide"><h2>Uygulamadan ekranlar</h2><div class="strip" tabindex="0"><figure><img src="img/tr-01-ana-sayfa.jpg" width="216" height="384" loading="lazy" alt="Ana sayfa"><figcaption>Ana sayfa</figcaption></figure><figure><img src="img/tr-02-hayvanlar.jpg" width="216" height="384" loading="lazy" alt="Hayvanlar"><figcaption>Hayvanlar</figcaption></figure><figure><img src="img/tr-03-soy-agaci.jpg" width="216" height="384" loading="lazy" alt="Soy ağacı"><figcaption>Soy ağacı</figcaption></figure><figure><img src="img/tr-04-takvim.jpg" width="216" height="384" loading="lazy" alt="Takvim"><figcaption>Takvim</figcaption></figure><figure><img src="img/tr-05-padoklar.jpg" width="216" height="384" loading="lazy" alt="Padoklar"><figcaption>Padoklar</figcaption></figure><figure><img src="img/tr-06-finans.jpg" width="216" height="384" loading="lazy" alt="Finans"><figcaption>Finans</figcaption></figure><figure><img src="img/tr-07-asistan.jpg" width="216" height="384" loading="lazy" alt="Asistan"><figcaption>Asistan</figcaption></figure><figure><img src="img/tr-08-hizli-kayit.jpg" width="216" height="384" loading="lazy" alt="Hızlı kayıt"><figcaption>Hızlı kayıt</figcaption></figure></div></section>
+<section id="raporlar" class="sec rep"><div><h2>18 rapor, hepsi veri girişinden</h2><p>Girdiğiniz kayıtlardan hesaplanır, yazdırılır ya da dışa aktarılır.</p></div><ul><li>Sürü envanteri</li><li>Hayvan listesi</li><li>Pedigri belgesi</li><li>Hayvan karnesi</li><li>Üreme özeti</li><li>Cinsiyet dağılımı ve yavru cinsiyet oranı</li><li>İlk doğum yaşı</li><li>Toplam, erkek ve dişi yavru</li><li>Doğum aralığı</li><li>Doğurganlık oranları</li><li>Tohumlama başarı oranı</li><li>İkizlik ve çoklu doğum</li><li>Sağlık</li><li>Canlı ağırlık artışı</li><li>Süt verimi</li><li>Gelir ve gider</li><li>Yem tüketimi</li><li>Kurban ve adak</li></ul></section>
+<section id="paketler" class="sec"><h2>Küçük sürüye ücretsiz başlayın</h2><p>Başlangıç paketi ücretsizdir. Fiyatlar Google Play’de görünür ve değişebilir.</p>
+<table><thead><tr><th>Paket</th><th>Hayvan</th><th>Kullanıcı</th><th>Yıllık</th></tr></thead><tbody><tr><th scope="row">Başlangıç</th><td>100</td><td>2</td><td>Ücretsiz</td></tr><tr><th scope="row">Küçük</th><td>200</td><td>4</td><td>₺500</td></tr><tr><th scope="row">Büyük</th><td>500</td><td>10</td><td>₺1.000</td></tr><tr><th scope="row">Sınırsız</th><td>Sınırsız</td><td>Sınırsız</td><td>₺2.000</td></tr></tbody></table><p class="small">Raporlar, içe aktarma, eşitleme ve yapay zekâ asistanı ücretli paketlerle açılır.</p></section>
+<section class="sec pf"><h2>Telefonda, bilgisayarda, tarayıcıda</h2><div class="pfs"><div><h3>Android</h3><p>Google Play’den yüklenir. Kamera ile küpe barkodu okur, bildirimle hatırlatır.</p></div><div><h3>Windows</h3><p>Kurulum dosyasıyla bilgisayara kurulur, tarayıcıda yerel olarak açılır.</p></div><div><h3>Tarayıcı</h3><p>Eşitleme sunucunuzla her cihazdan açılır. QR kodla giriş yapılır.</p></div></div></section>
+<section class="end"><h2>İlk hayvanı bugün kaydedin</h2><a class="btn" href="https://play.google.com/store/apps/details?id=com.surudefterim.app">Google Play’den indir</a></section>
+</main>
+<footer><span>© 2026 My Farm Manager</span><a href="gizlilik.html">Gizlilik politikası</a></footer>
+</body></html>
